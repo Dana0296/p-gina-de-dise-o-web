@@ -1,0 +1,36 @@
+h1 {
+   color: blueviolet;
+  font-size: 40px;
+  font-family: 'Poppins', sans-serif;
+  font-weight: bold;
+  background-color: rgba(255, 255, 255, 0.7);
+  padding: 10px 20px;
+  border-radius: 10px;
+}
+h4 {
+color: black;
+  font-size: 20px;
+  line-height: 1.6;
+  max-width: 800px;
+  margin: 20px auto;
+  font-family: 'Poppins', sans-serif;
+ background-color: rgba(255, 255, 255, 0.8);
+  padding: 20px;
+  border-radius: 15px;
+  max-width: 900px;
+  margin: 20px auto;
+
+}
+img {width:650px;
+border-radius: 30px;
+display:flex;justify-content: center;
+margin: auto; 
+}
+body {
+   background-image: url("https://wallpapers.com/images/hd/cute-cat-pattern-f52pyd5y7y9wk46z.jpg");
+    background-repeat: no-repeat; 
+    background-size: cover;       
+    background-position: center;  
+    background-attachment: fixed; 
+text-align: center;
+}

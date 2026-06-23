@@ -1,0 +1,23 @@
+.faq {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  max-width: 600px;
+  margin: 40px auto;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.faq h3 {
+  color: #c75b7a;
+  margin-top: 15px;
+}
+body {
+  
+    background-image: url("https://static.vecteezy.com/system/resources/previews/022/966/270/non_2x/cat-seamless-pattern-kitten-cat-paw-isolated-doodle-white-wallpaper-background-vector.jpg");
+    background-repeat: no-repeat; 
+    background-size: cover;       
+    background-position: center;  
+    background-attachment: fixed; 
+text-align: center;
+
+}
